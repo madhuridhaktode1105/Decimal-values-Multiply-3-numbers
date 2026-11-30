@@ -1,0 +1,9 @@
+#include<stdio.h>
+int main()
+{
+	float x,y,z,ans;
+	printf("Enter three Numbers");
+	scanf("%f%f%f",&x,&y,&z);
+	ans=x*y*z;
+	printf("Multiplication is %f",ans);
+}
